@@ -10,4 +10,13 @@ public class Main {
     public boolean isNumberEven(int n){
         return n%2 == 0;
     }
+
+    public int factorial(int n){
+        if (n == 1){
+            return 1;
+        }
+        else {
+            return factorial(n-1);
+        }
+    }
 }
