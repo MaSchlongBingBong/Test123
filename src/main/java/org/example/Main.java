@@ -12,6 +12,6 @@ public class Main {
     }
 
     public int factorial(int n){
-        return n <= 1 ? 1 : factorial(n-1);
+        return n <= 1 ? 1 : n * factorial(n-1);
     }
 }
