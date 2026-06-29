@@ -4,7 +4,7 @@ package org.example;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     static void main() {
-        //Icke war auch hier
+        // Icke war auch hier
         }
 
     public boolean isNumberEven(int n){
